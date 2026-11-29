@@ -19,6 +19,51 @@ A machine-learning classification project using the UCI Heart Disease dataset to
 7. Evaluation and error analysis
 8. Permutation importance
 9. Pipeline saving
+    
+## Project Visualizations
+
+## Exploratory Data Analysis
+
+### Target Distribution
+![Target Distribution](images/target%20distribution.png)
+
+### Numerical Feature Distributions
+![Numerical Distributions](images/univariate%20numerical.png)
+
+### Categorical Feature Distributions
+![Categorical Distributions](images/unvariate%20categorical.png)
+
+### Numerical Features vs Target
+![Numerical vs Target](images/bivariate%20numerical%20vs%20target.png)
+
+### Categorical Features vs Target
+![Categorical vs Target](images/bivariate%20categorical%20vs%20target.png)
+
+### Outliers
+![Outliers](images/outliers.png)
+
+### Correlation Heatmap
+![Correlation Heatmap](images/correlation.png)
+
+### Pairplot
+![Pairplot](images/pairplot.png)
+
+## Model Evaluation
+
+### Model Comparison
+![Model Comparison](images/model-comparison.png)
+
+### Logistic Regression Confusion Matrix
+![Confusion Matrix](images/lr-confusion-matrix.png)
+
+### Logistic Regression ROC Curve
+![ROC Curve](images/ROC.png)
+
+### Random Forest Feature Importance
+![Random Forest Feature Importance](images/random%20forest%20feature%20importance.png)
+
+### Permutation Feature Importance
+![Permutation Feature Importance](images/permutation%20feature%20importance.png)
 
 ## Models
 Logistic Regression, KNN, SVM, Decision Tree, and Random Forest.

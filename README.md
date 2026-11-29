@@ -1,5 +1,10 @@
 # Heart Disease Prediction using Machine Learning
 
+## Live Demo
+
+Try the application:
+https://heart-disease-lr.streamlit.app/
+
 ## Overview
 A machine-learning classification project using the UCI Heart Disease dataset to compare models for predicting the presence of heart disease. This project is for educational purposes, not clinical use.
 
